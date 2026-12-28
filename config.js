@@ -16,8 +16,8 @@ window.SD_CONFIG = {
   // ---- 1) Saving applications (powers the /applications dashboard) ----
   // Free Supabase project. See README.md, "Step 2". Paste both values from
   // Supabase > Project Settings > API (Project URL and the anon / publishable key).
-  supabaseUrl: "",
-  supabaseKey: "",
+  supabaseUrl: "https://wtuywkynyclnxuyfiidk.supabase.co",
+  supabaseKey: "sb_publishable_itMMoDOns0w1IvVZkLYdAQ_qPv_YSml",
 
   // ---- 2) Discord alert (optional but recommended) ----
   // Channel settings > Integrations > Webhooks > New Webhook > Copy URL
